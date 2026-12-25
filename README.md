@@ -1,6 +1,6 @@
 # Medicine demand forecast
 
-[![ci](https://github.com/Yafet01/drug-prescription-app/actions/workflows/ci.yml/badge.svg)](https://github.com/Yafet01/drug-prescription-app/actions/workflows/ci.yml)
+[![ci](https://github.com/Yafet01/medicine-demand-forecast/actions/workflows/ci.yml/badge.svg)](https://github.com/Yafet01/medicine-demand-forecast/actions/workflows/ci.yml)
 
 A web app for a clinic pharmacy that forecasts how many packets of each medicine it will dispense over the coming months, so stock can be ordered ahead of demand. Staff keep dispensing records in the app, and those records feed the next forecast.
 

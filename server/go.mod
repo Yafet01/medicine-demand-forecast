@@ -1,4 +1,4 @@
-module github.com/Yafet01/drug-prescription-app/server
+module github.com/Yafet01/medicine-demand-forecast/server
 
 go 1.26.0
 
